@@ -1,0 +1,16 @@
+services:
+  app:
+    image: ghcr.io/rubene107/test-go-cli2:latest
+    container_name: test-go-cli2-app
+    restart: unless-stopped
+    env_file: .env.db  # <- Aquí se inyectarán las credenciales
+    environment:
+      PORT: "8080"
+    networks:
+      atlas_default:
+        aliases:
+          - test-go-cli2-app
+
+networks:
+  atlas_default:
+    external: true

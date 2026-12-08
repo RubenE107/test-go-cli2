@@ -1,0 +1,6 @@
+{
+  "name": "test-go-cli2",
+  "template": "backend-go",
+  "port": 8080,
+  "needs_database": true
+}
